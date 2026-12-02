@@ -70,10 +70,10 @@ Les premiers sprints sont très guidés (TODO avec consigne et indice, exemples 
 
 ### Critères de validation
 
-- [ ] Sur le poste de chaque membre, l'accueil affiche « ✔ Base de données connectée : 9 produits trouvés ».
-- [ ] La page « La carte » affiche les 9 produits avec leur prix au format 9,00 €.
-- [ ] Chaque membre a au moins une pull request relue par un coéquipier puis fusionnée.
-- [ ] La coche verte de GitHub Actions est présente sur main.
+- [x] Sur le poste de chaque membre, l'accueil affiche « ✔ Base de données connectée : 9 produits trouvés ».
+- [x] La page « La carte » affiche les 9 produits avec leur prix au format 9,00 €.
+- [x] Chaque membre a au moins une pull request relue par un coéquipier puis fusionnée.
+- [x] La coche verte de GitHub Actions est présente sur main.
 
 ## Sprint 2 · La vitrine
 
@@ -112,10 +112,10 @@ Les premiers sprints sont très guidés (TODO avec consigne et indice, exemples 
 
 ### Critères de validation
 
-- [ ] « Nos restaurants » affiche les 3 restaurants avec le bon badge selon l'heure.
-- [ ] Les 4 tests des horaires sont verts, sur le poste et sur GitHub.
-- [ ] Plus aucun « [À compléter] » dans les pages légales ; l'hébergeur est cité.
-- [ ] Le MCD correspond aux tables du script 01-schema.sql.
+- [x] « Nos restaurants » affiche les 3 restaurants avec le bon badge selon l'heure.
+- [x] Les 4 tests des horaires sont verts, sur le poste et sur GitHub.
+- [x] Plus aucun « [À compléter] » dans les pages légales ; l'hébergeur est cité.
+- [x] Le MCD correspond aux tables du script 01-schema.sql.
 
 ## Sprint 3 · Le panier · version 1
 
@@ -156,10 +156,10 @@ Les premiers sprints sont très guidés (TODO avec consigne et indice, exemples 
 
 ### Critères de validation
 
-- [ ] Restaurant République, 2 crousty classiques (2 sauces différentes) et 1 soda : 3 lignes, total 20,50 €. Soda retiré : 18,00 €.
-- [ ] Le 11e article est refusé avec un message.
-- [ ] Les 8 tests du panier sont verts.
-- [ ] Chaque membre a rempli sa note de reprise.
+- [x] Restaurant République, 2 crousty classiques (2 sauces différentes) et 1 soda : 3 lignes, total 20,50 €. Soda retiré : 18,00 €.
+- [x] Le 11e article est refusé avec un message.
+- [x] Les 8 tests du panier sont verts.
+- [x] Chaque membre a rempli sa note de reprise.
 
 ## Sprint 4 · Reprise et commande
 
