@@ -31,6 +31,21 @@ Projet réalisé en équipe, en méthode Scrum, dans le cadre du **BTS SIO optio
 
 Au départ, le site **démarre et fonctionne**, mais il fait peu de choses : la page d'accueil vérifie que la base de données répond, les autres pages existent mais sont vides. À chaque sprint, vous complétez les parties marquées `TODO` (voir [Où est mon travail ?](#où-est-mon-travail-)).
 
+### État d'avancement — Sprint 3 (`v1.0`)
+
+- **Catalogue & Restaurants (Sprint 2) :** affichage de la carte et des restaurants avec calcul de l'état d'ouverture en temps réel (`HorairesService.EstOuvert`).
+- **Panier & Choix du restaurant (Sprint 3) :** mémorisation du restaurant choisi en session (`PanierSession`), ajout de produits au panier et calcul du total (`PanierService`).
+- **Tests unitaires :** suite xUnit exécutée via `dotnet test` pour valider les règles métier.
+
+#### Captures d'écran
+
+- **Catalogue et état d'ouverture des restaurants :**
+  ![Catalogue restaurants](docs/captures/restaurants.png)
+- **Panier et calcul du total :**
+  ![Panier](docs/captures/panier.png)
+- **Validation des tests unitaires (`dotnet test`) :**
+  ![Tests](docs/captures/dotnet-test.png)
+
 ---
 
 ## Prérequis
