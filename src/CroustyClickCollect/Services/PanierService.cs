@@ -56,10 +56,9 @@ public static class PanierService
 
     public static bool PeutAjouter(List<LignePanier> panier, int quantite)
     {
-        // TODO S3-06 (sprint 3) : appliquer la règle RG2 (10 articles maximum).
-        //   Consigne : renvoyer true si on peut ajouter « quantite » articles sans
-        //              dépasser ArticlesMaximum, false sinon.
-        //   Indice   : utilisez CompterArticles(panier).
-        return true;
+        // S3-06 : règle RG2, une commande contient 10 articles maximum.
+        int dejaDansLePanier = CompterArticles(panier);
+
+        return dejaDansLePanier + quantite <= ArticlesMaximum;
     }
 }
