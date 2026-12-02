@@ -8,6 +8,10 @@
 
 | N° | Sprint | Ce que je fais | Ce que je dois voir | Résultat (date, OK / KO) |
 |---|---|---|---|---|
-| 1 | 1 | J'ouvre la page d'accueil | « ✔ Base de données connectée : 9 produits trouvés » | |
-| 2 | 1 | Je clique sur « La carte » | 9 produits, avec leur prix au format 9,00 € | |
-| 3 | 2 | … | … | |
+| 1 | 1 | J'ouvre la page d'accueil | « ✔ Base de données connectée : 9 produits trouvés » | 02/12/2026 — OK |
+| 2 | 1 | Je clique sur « La carte » | 9 produits, avec leur prix au format 9,00 € | 02/12/2026 — OK |
+| 3 | 2 | J'ouvre « Nos restaurants » | Les 3 restaurants s'affichent avec leur statut d'ouverture selon l'heure | 02/12/2026 — OK |
+| 4 | 2 | J'ouvre les pages légales (Mentions légales, Confidentialité, CGV) | Les pages s'affichent sans « [À compléter] » | 02/12/2026 — OK |
+| 5 | 3 | Je choisis le restaurant République, ajoute 2 crousty classiques (2 sauces différentes) et 1 soda dans le panier | 3 lignes dans le panier et un total de 20,50 € | 02/12/2026 — OK |
+| 6 | 3 | Je clique sur « Retirer » sur la ligne du soda | Le soda disparaît et le total passe à 18,00 € | 02/12/2026 — OK |
+| 7 | 3 | J'essaie d'ajouter un 11e article au panier | L'ajout est refusé et un message d'erreur s'affiche (maximum 10 articles) | 02/12/2026 — OK |
