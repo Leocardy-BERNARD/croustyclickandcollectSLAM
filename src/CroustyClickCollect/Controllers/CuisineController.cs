@@ -38,13 +38,18 @@ public class CuisineController : Controller
     [HttpPost]
     public IActionResult AvancerEtat(int id)
     {
-        // TODO S5-07 (sprint 5) : faire avancer l'état d'une commande (K3, RG6, RG10).
-        //   Consigne : 1) lire la commande ; 2) si elle n'existe pas ou si elle appartient
-        //              à un autre restaurant que celui de la personne connectée,
-        //              renvoyer NotFound() ; 3) sinon, calculer l'état suivant et l'enregistrer
-        //              (s'il n'y a pas d'état suivant, ne rien changer).
-        //   Indice   : _commandes.GetParId(...), RestaurantDeLaPersonneConnectee(),
-        //              EtatCommandeService.EtatSuivant(...), _commandes.ChangerEtat(...).
+        Commande? commande = _commandes.GetParId(id);
+
+        if (commande == null || commande.RestaurantId != RestaurantDeLaPersonneConnectee())
+        {
+            return NotFound();
+        }
+
+        string? suivant = EtatCommandeService.EtatSuivant(commande.Etat);
+        if (suivant != null)
+        {
+            _commandes.ChangerEtat(commande.Id, suivant);
+        }
 
         return RedirectToAction("Index");
     }
