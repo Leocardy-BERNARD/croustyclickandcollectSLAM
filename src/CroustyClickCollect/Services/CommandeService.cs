@@ -20,11 +20,10 @@ public class CommandeService
 
     public static string GenererCodeRetrait()
     {
-        // TODO S4-02 (sprint 4) : fabriquer le code de retrait (RG8).
-        //   Consigne : renvoyer un code de 4 chiffres tiré au hasard, sous forme de texte.
-        //   Indice   : Random.Shared.Next(min, max) donne un nombre au hasard (max exclu).
-        //              Attention : le code « 0042 » doit garder ses zéros devant.
-        return "0000";
+        int nombre = Random.Shared.Next(0, 10000);
+        return nombre.ToString("D4");
+
+        
     }
 
     /// <summary>
