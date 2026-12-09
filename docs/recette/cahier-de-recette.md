@@ -8,7 +8,7 @@
 
 | N° | Sprint | Ce que je fais | Ce que je dois voir | Résultat (date, OK / KO) |
 |---|---|---|---|---|
-| 1 | 1 | J'ouvre la page d'accueil | « ✔ Base de données connectée : 9 produits trouvés » | 02/12/2026 — OK |
+| 1 | 1 | J'ouvre la page d'accueil | «  Base de données connectée : 9 produits trouvés » | 02/12/2026 — OK |
 | 2 | 1 | Je clique sur « La carte » | 9 produits, avec leur prix au format 9,00 € | 02/12/2026 — OK |
 | 3 | 2 | J'ouvre « Nos restaurants » | Les 3 restaurants s'affichent avec leur statut d'ouverture selon l'heure | 02/12/2026 — OK |
 | 4 | 2 | J'ouvre les pages légales (Mentions légales, Confidentialité, CGV) | Les pages s'affichent sans « [À compléter] » | 02/12/2026 — OK |
