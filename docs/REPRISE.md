@@ -15,8 +15,11 @@
 **Prénom :** Chadi
 
 - Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :
+  - Sprint 1 : `S1-04 (afficher le prix du produit).
   - Sprint 2 : `S2-01` (affichage des restaurants), `S2-03` (activation des tests des horaires — PR #14), revue et fusion de pull requests.
-  - Sprint 3 : `S3-01` (lecture d'un produit par son identifiant — PR #15, `S3-02` mémorisation du restaurant choisi en session — PR #17, `S3-03` ajout d'un article au panier avec gestion des doublons et limite à 10 — PR #16), mise à jour du `README.md` (captures d'écran) et du cahier de recette `docs/recette/cahier-de-recette.md`, revue et fusion de pull requests.
+  - Sprint 3 : `S3-01` (lecture d'un produit par son identifiant — PR #15, `S3-02` mémorisation du restaurant choisi en session — PR #17, `S3-03` ajout d'un article au panier avec gestion des doublons et limite à 10 — PR #16), mise à jour du `README.md`
+  - Sprint 4 : `S4-02` (Fabriquer le code de retrait) RG8.
+  - (captures d'écran) et du cahier de recette `docs/recette/cahier-de-recette.md`, revue et fusion de pull requests.
 - Ce que je sais maintenant faire seul : développer des fonctionnalités en C# / ASP.NET Core (services, session, contrôleurs), exécuter et vérifier les tests unitaires (`dotnet test`), gérer les branches, pull requests et tags Git sur GitHub.
 - Ce que je n'ai pas encore compris : la persistance complète d'une commande en base de données (Sprint 4) et la lecture détaillée de certains diagrammes UML/classes.
 - Ce qui n'est pas terminé et où ça en est (nom de la branche) : finalisation de `docs/REPRISE.md` et vérification finale de la branche `main` (`v1.0`) avant le stage ; suite du projet (commande et suivi) prévue au retour de stage.
