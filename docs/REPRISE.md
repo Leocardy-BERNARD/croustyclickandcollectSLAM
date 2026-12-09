@@ -23,7 +23,7 @@
 
 ---
 
-**Prénom :** Léocardy
+**Prénom :** Leocardy
 
 - Ce que j'ai réalisé dans le projet (numéros de TODO, liens des pull requests) :
   - Sprint 2 : `S2-02` (règle d'ouverture des restaurants — PR #10), `S2-06` (politique de confidentialité — PR #12), conception MCD et MLD (`docs/conception/MCD.png`, `docs/conception/MLD.png` — PR #21).
