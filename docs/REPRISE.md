@@ -77,4 +77,4 @@
   - Sprint 3 : `S3-07` (bouton de suppression d'une ligne du panier — PR #28) et avancée sur l'état de commande (PR #26).
   - Ce que je sais maintenant faire seul : modifier des vues Razor (`.cshtml`), relier des actions aux contrôleurs et pousser des modifications via pull request.
 - Ce que je n'ai pas encore compris : Rien.
-- Ce qui n'est pas terminé et où ça en est (nom de la branche) : tâches du Sprint 3 fusionnées sur `main` ; à relire et compléter si besoin avant le 11 décembre.
+- Ce qui n'est pas terminé et où ça en est (nom de la branche) : tâches du Sprint 3 fusionnées sur `main` ;
