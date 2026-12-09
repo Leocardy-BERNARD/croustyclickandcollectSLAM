@@ -16,12 +16,20 @@ public static class CreneauService
     /// </summary>
     public static List<DateTime> CreneauxDisponibles(DateTime maintenant, TimeSpan ouverture, TimeSpan fermeture)
     {
-        // TODO S4-01 (sprint 4) : calculer la liste des créneaux de retrait (RG3).
-        //   Consigne : un créneau est proposé s'il commence au moins 20 minutes après
-        //              « maintenant » et s'il se termine au plus tard à la fermeture.
-        //   Indice   : partez de maintenant.Date + ouverture, puis avancez de 15 minutes
-        //              avec une boucle while et AddMinutes(...). Les tests de
-        //              CreneauServiceTests.cs donnent des exemples précis.
-        return new List<DateTime>();
+        List<DateTime> creneaux = new List<DateTime>();
+        DateTime creneau = maintenant.Date + ouverture;
+        DateTime finDeJournee = maintenant.Date + fermeture;
+        DateTime auPlusTot = maintenant.AddMinutes(DelaiPreparationMinutes);
+
+        while (creneau.AddMinutes(DureeCreneauMinutes) <= finDeJournee)
+        {
+            if (creneau >= auPlusTot)
+            {
+                creneaux.Add(creneau);
+            }
+            creneau = creneau.AddMinutes(DureeCreneauMinutes);
+        }
+
+        return creneaux;
     }
 }
