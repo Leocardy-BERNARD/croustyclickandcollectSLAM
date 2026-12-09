@@ -60,9 +60,12 @@
   - Sprint 1 : `S1-05` (Ecrire le texte de presentation de l'enseigne) V1.   
   - Sprint 2 : `S2-04` (affichage de l'état d'ouverture des restaurants — PR #19).
   - Sprint 3 : `S3-06` et `S3-08` (panier et tests unitaires du panier — PR #27, PR #29).
-- Ce que je sais maintenant faire seul : lancer et vérifier les tests unitaires avec `dotnet test` et travailler sur une branche dédiée via pull request.
-- Ce que je n'ai pas encore compris : à compléter par Idriss avant le 11 décembre.
-- Ce qui n'est pas terminé et où ça en est (nom de la branche) : tâches du Sprint 3 fusionnées sur `main` ; à relire et compléter si besoin avant le 11 décembre.
+- Ce que je sais maintenant faire seul : - Lancer et vérifier les tests unitaires avec `dotnet test`, et lire un test rouge pour savoir quelle valeur était attendue.
+  - Activer un test en retirant le `Skip` de `[Fact(Skip = "...")]`.
+  - Travailler sur une branche dédiée (une branche par TODO) et ouvrir une pull request avec `Closes #numéro`.
+  - Appeler une méthode d'un service statique depuis un contrôleur, et écrire une règle simple dans un service (comparaison avec `ArticlesMaximum` en s'appuyant        sur `CompterArticles`).
+- Ce que je n'ai pas encore compris :  Pourquoi un test peut être vert alors que la méthode n'est pas finie (exemple : `CalculerTotal_PanierVide_Donne0` passe        tant que `CalculerTotal` renvoie `0`).
+- Ce qui n'est pas terminé et où ça en est (nom de la branche) : finalisation de `docs/REPRISE.md` et vérification finale de la branche `main` (`v1.0`) avant le      stage ; suite du projet (commande et suivi) prévue au retour de stage.
 
 ---
 
