@@ -50,8 +50,6 @@
 * Ce que je n'ai pas encore compris :
    * Comment la session garde le panier d'une page à l'autre sérialisation dans `PanierSession`.
    * Comment Dapper transforme le résultat d'une requête SQL en objet C# (correspondance entre colonnes et propriétés).
-   * Le décalage d'heure entre le Codespace (UTC) et l'heure française, qui fausse les tests des horaires et des créneaux.
-   * L'enregistrement d'une commande et de ses lignes en une seule fois dans la base (S4-04).
 * Ce qui n'est pas terminé et où ça en est:
    * Toutes mes tâches des sprints 2, 3 et 4 sont fusionnées sur `main` ; les branches `S4-01-creneaux` et `S4-03-prix-serveur` peuvent être supprimées.
 ---
